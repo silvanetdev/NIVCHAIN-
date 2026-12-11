@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NivChain | Academic Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Niv<span>Chain</span></div>
+        <div class="nav-tag">ACADEMIC VERIFICATION</div>
+    </header>
+
+    <main>
+
+        <!-- PAGE 1: WELCOME -->
+        <section id="welcomePage" class="page active">
+            <div class="hero">
+                <div class="security-icon">◆</div>
+
+                <h1>Welcome to <span>NivChain</span></h1>
+
+                <p class="subtitle">
+                    A blockchain-based academic credential
+                    verification platform.
+                </p>
+
+                <p>
+                    Verify academic qualifications through a
+                    secure and transparent verification process.
+                </p>
+
+                <button onclick="goToPage('verificationPage')">
+                    Get Started →
+                </button>
+
+                <div class="note">
+                    Secure • Transparent • Reliable
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PAGE 2: STUDENT VERIFICATION -->
+        <section id="verificationPage" class="page">
+            <div class="container">
+
+                <h2>Student Verification</h2>
+                <p class="subtitle">
+                    Enter your academic information to continue.
+                </p>
+
+                <label for="institution">Select Institution</label>
+
+                <select id="institution">
+                    <option value="">Choose your institution</option>
+                    <option value="University of Lagos">University of Lagos</option>
+                    <option value="University of Ibadan">University of Ibadan</option>
+                    <option value="University of Nigeria">University of Nigeria</option>
+                    <option value="Ahmadu Bello University">Ahmadu Bello University</option>
+                    <option value="Covenant University">Covenant University</option>
+                    <option value="Other Institution">Other Institution</option>
+                </select>
+
+                <label for="matricNumber">Matriculation Number</label>
+
+                <input
+                    type="text"
+                    id="matricNumber"
+                    placeholder="2024/1234567"
+                >
+
+                <button onclick="verifyStudent()">
+                    Verify Student →
+                </button>
+
+                <button class="secondary-btn"
+                    onclick="goToPage('welcomePage')">
+                    Back
+                </button>
+
+                <p id="verificationMessage" class="message"></p>
+            </div>
+        </section>
+
+
+        <!-- PAGE 3: BIOMETRIC VERIFICATION -->
+        <section id="biometricPage" class="page">
+            <div class="container">
+
+                <h2>Identity Verification</h2>
+
+                <p class="subtitle">
+                    Complete the simulated fingerprint verification.
+                </p>
+
+                <div class="fingerprint">◎</div>
+
+                <p id="fingerprintStatus">
+                    Ready for fingerprint verification
+                </p>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+                <p id="fingerprintMessage">
+                    Click the button below to begin.
+                </p>
+
+                <button id="fingerprintButton"
+                    onclick="verifyFingerprint()">
+                    Start Verification
+                </button>
+
+                <button class="secondary-btn"
+                    onclick="goToPage('verificationPage')">
+                    Back
+                </button>
+            </div>
+        </section>
+
+
+        <!-- PAGE 4: STUDENT PROFILE -->
+        <section id="profilePage" class="page">
+            <div class="container">
+
+                <div class="success-icon">✓</div>
+
+                <h2>Verification Successful</h2>
+
+                <p class="subtitle">
+                    Student academic profile
+                </p>
+
+                <div class="profile-card">
+
+                    <div class="profile-photo">
+                      <img src="pass.jpg" alt="student passport">
+                    </div>
+
+                    <h3 id="studentName">Adenuga Tinubu</h3>
+
+                    <p class="verified">✓ Identity Verified</p>
+
+                    <div class="profile-details">
+                        <p><strong>Institution:</strong>
+                            <span id="profileInstitution"></span>
+                        </p>
+
+                        <p><strong>Matric Number:</strong>
+                            <span id="profileMatric"></span>
+                        </p>
+
+                        <p><strong>Department:</strong>
+                            Computer Science
+                        </p>
+
+                        <p><strong>Qualification:</strong>
+                            Bachelor's Degree
+                        </p>
+
+                        <p><strong>Degree Classification:</strong>
+                            Second Class Upper
+                        </p>
+
+                        <p><strong>Graduation Year:</strong>
+                            2025
+                        </p>
+                    </div>
+                </div>
+
+                <p class="demo-note">
+                    Demonstration profile — sample academic data.
+                </p>
+
+                <button onclick="goToPage('welcomePage')">
+                    Back to Home
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NivChain | Academic Credential Verification</p>
+        <p>Prototype Demonstration</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
